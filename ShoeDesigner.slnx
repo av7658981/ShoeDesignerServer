@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="ShoeDesigner.Api/ShoeDesigner.Api.csproj" />
+  <Project Path="ShoeDesigner.Business/ShoeDesigner.Business.csproj" />
+  <Project Path="ShoeDesigner.Data/ShoeDesigner.Data.csproj" />
+  <Project Path="ShoeDesigner.Tests/ShoeDesigner.Tests.csproj" />
+</Solution>
